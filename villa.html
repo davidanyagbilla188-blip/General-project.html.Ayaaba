@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="=firstname" onkeyup= "getnames()" placeholder="Enter firstname"/>
+    <br/>                           <br/>
+    <input type="text" id="=surname" onkeyup= "getnames()" placeholder="Enter surname" />
+    <br/>                             <br/>
+    <input type="text" id="fullname" readonly />
+    <script>
+        function fullname(firstname, lastname){
+            document.getElementById('fullname').value
+            =firstname + " " + lastname; 
+        }
+        function getnames(){
+            let fname = document.getElementById("firstname").value;
+            let sname = document.getElementById("surname").value;
+            Fullname(fname,sname);
+        }
+    </script>
+</body>
+</html>
